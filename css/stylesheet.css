@@ -1,0 +1,117 @@
+
+/* Designet på hele siden */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    color: #222;
+}
+
+/* Toppen av siden */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Overskrifter */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: #1e3a5f;
+}
+
+/* Hovedinnholdet */
+main {
+    padding: 20px;
+}
+
+.front-image {
+    display: block;
+    width: 100%;
+    height: 300px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.module-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 16px 0;
+    border-radius: 10px;
+}
+
+.answer-button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #1e3a5f;
+    border-radius: 6px;
+    background: white;
+    color: #222;
+    text-align: left;
+    cursor: pointer;
+}
+
+.answer-button.correct {
+    background: #d7f0dc;
+}
+
+.answer-button.incorrect {
+    background: #f8d7da;
+}
+
+.answer-button:disabled {
+    cursor: default;
+}
+
+#next-btn {
+    margin-top: 10px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #1e3a5f;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hver modul */
+main div {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Lenker */
+a {
+    color: #031e38;
+    text-decoration: none;
+}
+
+/* Når man holder musen over en lenke */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Bunnen av siden */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .front-image {
+        height: 200px;
+    }
+}
