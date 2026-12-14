@@ -18,4 +18,4 @@ Når du lager en ny modul, legg HTML-filen i `moduler/`, lenk til `../css/styles
 - Feilsøking av nettverk
 
 creds til https://www.youtube.com/watch?v=PBcqGxrr9g8 for js delen
-creds til 
+sikdda that shit med chest
