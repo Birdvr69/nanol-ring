@@ -19,3 +19,4 @@ Når du lager en ny modul, legg HTML-filen i `moduler/`, lenk til `../css/styles
 
 creds til https://www.youtube.com/watch?v=PBcqGxrr9g8 for js delen
 sikdda that shit med chest
+brukte wave 
